@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  background-color: #f5edd4;
+}
+
+.App {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  height: 120vh;
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px;
+}
+
+.header {
+  text-align: center;
+  background-color: #f8c7c3;
+  width: 40%;
+  border-radius: 30px;
+  height: 70px;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+  margin-bottom: 50px;
+}
+.header h1 {
+  font-size: 50px;
+  background-color: transparent;
+}
+
+.inputfield {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  background-color: #ffd65a;
+  border-radius: 30px;
+  height: 70px;
+}
+
+.inputfield > * {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 30px;
+  border: 1px solid #f93827;
+  outline: none;
+  text-align: center;
+  background-color: #f8c7c3;
+}
+
+.addbtn {
+  background-color: #f93827 !important;
+  color: #f8c7c3 !important;
+  width: 10%;
+}
+
+.input {
+  width: 60%;
+  margin-right: 20px;
+}
+
+.todolist {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 78%;
+  background-color: #ffd65a;
+  border-radius: 30px;
+  max-height: fit-content;
+  min-height: 30%;
+  margin-top: 30px;
+  padding: 20px;
+  flex-direction: column;
+}
+
+.todoitem {
+  border-bottom: 1px solid #f93827;
+  background-color: #fae3a0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+  border-radius: 30px;
+}
+
+.todotext {
+  background-color: transparent;
+}
