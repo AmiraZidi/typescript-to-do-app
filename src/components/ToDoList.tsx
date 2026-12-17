@@ -9,7 +9,7 @@ const ToDoList= ({todos}:Props) => {
   return (
     <div className='todolist'>
         {todos.map((el)=>
-        <div className='todoitem'>
+        <div className='todoitem' key={el.id}>
             <h1 className='todotext'>{el.todo}</h1>
         </div>)}
     </div>
